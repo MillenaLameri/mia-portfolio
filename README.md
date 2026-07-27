@@ -1,4 +1,4 @@
-# MIA.OS
+# MIA.DEV
 
 Meu portfólio pessoal transformado em um pequeno sistema operacional retrô.
 
