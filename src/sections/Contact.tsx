@@ -230,7 +230,7 @@ export function Contact() {
                   </a>
 
                   <a
-                    href="https://www.linkedin.com/"
+                    href="https://www.linkedin.com/in/millena-lameri-48b737187"
                     target="_blank"
                     rel="noreferrer"
                     className="group grid grid-cols-[42px_minmax(0,1fr)_20px] items-center gap-3 rounded-xl border-2 border-[var(--retro-ink)] bg-white p-3 shadow-[4px_4px_0_rgba(34,40,44,0.2)] transition-all hover:translate-x-[2px] hover:translate-y-[2px] hover:bg-[var(--retro-accent)] hover:shadow-[2px_2px_0_rgba(34,40,44,0.2)] sm:p-4"
