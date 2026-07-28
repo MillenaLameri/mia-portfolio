@@ -54,7 +54,7 @@ export const projects: Project[] = [
     description:
       "Evolução de jornadas digitais de atendimento, consultas, exames e serviços integrados aos sistemas internos da operadora.",
     technologies: ["WhatsApp", "APIs", ".NET", "Azure", "Integrações"],
-    result: "33% DE REDUÇÃO NO CALL CENTER",
+    result: "63% DE REDUÇÃO NO CALL CENTER",
     icon: "bot",
   },
   {
